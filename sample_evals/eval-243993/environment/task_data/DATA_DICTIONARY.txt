@@ -1,0 +1,38 @@
+Columns of ng_pathogen_detection_isolates.tsv (NCBI Pathogen Detection field names kept)
+
+genome_id                 neutral row id
+project_code              neutral code shared by genomes deposited under one BioProject
+LibraryLayout, Platform   sequencing run layout and platform (when reads are in SRA)
+asm_level                 assembly level (Contig, Scaffold, Chromosome, Complete Genome)
+asm_stats_contig_n50, asm_stats_length_bp, asm_stats_n_contig   assembly statistics
+assembly_method           assembler named by the submitter or NCBI
+attribute_package         BioSample attribute package used by the submitter
+bioproject_center         centre that registered the BioProject
+isolate_identifiers       laboratory isolate names and synonyms from the BioSample ("; "-separated)
+collected_by              collecting institution as submitted
+collection_date           sample collection date as submitted (may be year, year-month or full date)
+epi_type                  NCBI epidemiological type
+geo_loc_name              country[:region] of collection as submitted
+host, host_disease        host and disease as submitted
+isolation_source          specimen or isolation source as submitted
+lat_lon                   coordinates as submitted
+sample_name               BioSample sample name
+scientific_name, taxid, species_taxid   organism name and taxonomy ids
+serovar                   serovar/typing field as submitted (often a sequence type)
+source_type               NCBI source type
+sra_center                centre that submitted the reads
+sra_release_date          date the reads were released
+strain                    strain name as submitted
+sequenced_by, project_name, collected_by   free-text provenance fields as submitted
+target_creation_date      date NCBI Pathogen Detection first processed the genome
+minsame, mindiff          SNP distances to the closest isolate in the same / a different SNP cluster
+computed_types            types computed by NCBI (empty for this species)
+number_drugs_resistant / _intermediate / _susceptible / _tested   counts from submitted antibiograms
+number_amr_genes, number_core_amr_genes   AMRFinderPlus element counts
+AST_phenotypes            submitted antibiogram interpretations (drug=S/I/R)
+AMR_genotypes             AMRFinderPlus resistance elements, comma-separated; point mutations are
+                          written gene_change=POINT; =PARTIAL, =PARTIAL_END_OF_CONTIG and
+                          =MISTRANSLATION mark incomplete or interrupted gene hits
+AMR_genotypes_core        the subset of AMR_genotypes in AMRFinderPlus's core database
+number_stress_genes, stress_genotypes, number_virulence_genes, virulence_genotypes   other AMRFinderPlus elements
+amrfinder_version, refgene_db_version, amrfinder_analysis_type, amrfinder_applied   AMRFinderPlus run details
